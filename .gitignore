@@ -1,0 +1,115 @@
+# ─────────────────────────────────────────────
+#  TruthGuard – Root .gitignore
+#  Covers: Python backend + React/Vite frontend
+# ─────────────────────────────────────────────
+
+# ── Secrets & Environment ──────────────────────
+.env
+.env.*
+!.env.example          # allow a safe template to be committed
+*.env
+
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyc
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# MyPy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# ── ML Model & Large Data Files ───────────────
+# These are too large for git (use Git LFS or cloud storage)
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.bin
+*.joblib
+
+# Large datasets (keep requirements.txt, params, etc.)
+backend/Fake.csv
+backend/True.csv
+backend/data.csv
+*.csv
+
+# ── Node / Frontend ───────────────────────────
+node_modules/
+frontend/node_modules/
+
+# Vite build output
+dist/
+dist-ssr/
+frontend/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env overrides (Vite)
+*.local
+
+# ── OS / Editor ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode (keep extensions recommendation)
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Windows
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Misc ──────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+.cache/

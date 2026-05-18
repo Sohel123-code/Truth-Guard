@@ -1,0 +1,50 @@
+# ─────────────────────────────────────────────
+#  TruthGuard Backend – .gitignore
+# ─────────────────────────────────────────────
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ML model binaries (too large for git – hosted separately)
+*.pkl
+*.pickle
+*.h5
+*.joblib
+*.bin
+*.pt
+*.onnx
+
+# Large datasets (downloaded at runtime via gdown)
+Fake.csv
+True.csv
+data.csv
+*.csv
+
+# Logs
+*.log
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: truthguard-backend
+    runtime: python
+    region: oregon          # free tier region
+    plan: free
+
+    # Root directory of the backend code
+    rootDir: backend
+
+    # Install Python dependencies (includes gdown for dataset download)
+    buildCommand: pip install -r requirements.txt
+
+    # gunicorn: 1 worker (free tier RAM), 300s timeout to allow model training on cold start
+    startCommand: gunicorn backend:app --bind 0.0.0.0:$PORT --workers 1 --timeout 300 --preload
+
+    # Environment variables — fill in values in Render Dashboard (never commit real values)
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_API_KEY3
+        sync: false
+      - key: NEWS_API_KEY
+        sync: false
+      - key: NEWSIO_API_KEY
+        sync: false
+      - key: open_api_key
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+
+    # Render uses this to confirm the service is alive
+    healthCheckPath: /health

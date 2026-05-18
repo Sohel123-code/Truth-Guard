@@ -1,0 +1,157 @@
+.review-page {
+  padding: 2.5rem 1.25rem;
+  background-color: var(--background);
+  min-height: calc(100vh - 70px);
+}
+
+.review-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.review-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.review-icon {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.review-header h1 {
+  font-size: clamp(1.75rem, 5vw, 2.8rem);
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.review-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 1.5rem;
+}
+
+.review-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+  color: var(--primary);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.reasoning-content {
+  line-height: 1.8;
+  color: var(--text-main);
+}
+
+.reasoning-content p {
+  margin-bottom: 1.25rem;
+}
+
+.review-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sidebar-card {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.verdict-pill {
+  background: var(--background);
+  padding: 0.75rem;
+  border-radius: 6px;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.ml-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ml-stat label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.process-list {
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.process-list li {
+  margin-bottom: 0.75rem;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.process-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .review-page {
+    padding: 1.75rem 1rem;
+  }
+
+  .review-header {
+    margin-bottom: 2rem;
+  }
+
+  .review-section {
+    padding: 1.25rem;
+  }
+
+  .review-sidebar {
+    grid-template-columns: 1fr;
+  }
+}

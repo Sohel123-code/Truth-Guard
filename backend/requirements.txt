@@ -1,0 +1,13 @@
+Flask==3.0.3
+flask-cors==4.0.1
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==1.26.4
+agno==1.4.4
+duckduckgo-search==6.3.7
+python-dotenv==1.0.1
+newsapi-python==0.2.7
+requests==2.32.3
+gunicorn==22.0.0
+gdown==5.2.0
+
